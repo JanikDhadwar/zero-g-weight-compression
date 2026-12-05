@@ -1,0 +1,46 @@
+[
+  {
+    "file": "model\\config.json",
+    "Hash": "1D556EAB73B69C7F11F64C557A2F9C6F440BD4C6B89BB2584A6B498C92603843"
+  },
+  {
+    "file": "model\\model.safetensors",
+    "Hash": "80521B40281D6CE74E35C9282C22539E75AA0AC8578892B2A59955EF78D55DA1"
+  },
+  {
+    "file": "model\\tokenizer_config.json",
+    "Hash": "4BB9AF56A342753D39374F4016A16574CAB299FE088E896F425CE3C433F61424"
+  },
+  {
+    "file": "model\\tokenizer.json",
+    "Hash": "9CA9ACDDB6525A194EC8AC7A87F24FBBA7232A9A15FFA1AF0C1224FCD888E47C"
+  },
+  {
+    "file": "qwen4b\\config.json",
+    "Hash": "8BA006F74FECFAAEB392872A60F4A480E7EC9860153D2E1B769EC81F9A147F8A"
+  },
+  {
+    "file": "qwen4b\\model-00001-of-00003.safetensors",
+    "Hash": "328A91D3122359D5547F9D79521205BC0A46E1F79A792DFE650E99FC2D651223"
+  },
+  {
+    "file": "qwen4b\\model-00002-of-00003.safetensors",
+    "Hash": "6CD087B316306A68C562436B5492EDBCF6E16C6DBA3A1308279CAA5A58E21CA5"
+  },
+  {
+    "file": "qwen4b\\model-00003-of-00003.safetensors",
+    "Hash": "E4BF436957184F4EEB86A80E9DB394503F1F56446B2E6B7EDEAC5B81470F4CA1"
+  },
+  {
+    "file": "qwen4b\\model.safetensors.index.json",
+    "Hash": "6DC0981B8829FEAD746441F68F38F24C5CA4A3A66351F652C26C6DF0EFC43AB2"
+  },
+  {
+    "file": "qwen4b\\tokenizer_config.json",
+    "Hash": "D5D09F07B48C3086C508B30D1C9114BD1189145B74E982A265350C923ACD8101"
+  },
+  {
+    "file": "qwen4b\\tokenizer.json",
+    "Hash": "AEB13307A71ACD8FE81861D94AD54AB689DF773318809EED3CBE794B4492DAE4"
+  }
+]

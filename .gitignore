@@ -1,0 +1,7 @@
+.venv/
+model/
+qwen4b/
+cuda-cache/
+hf-cache/
+__pycache__/
+*.log
